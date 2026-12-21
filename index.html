@@ -1,69 +1,486 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="en">
     <head>
         <meta charset="utf-8">
         <title>
-            Sura Vie – Live It Up! | Multi-Cuisine Dining
+            Demo Bistro – Sample Restaurant &amp; Lounge | Dummy Template
         </title>
-        <meta content="" name="description">
-        <meta content="" name="author">
-        <meta content="" name="keywords">
+        <meta content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dummy restaurant homepage template." name="description">
+        <meta content="Kads Digital Solutions" name="author">
+        <meta content="dummy, restaurant, template, demo bistro" name="keywords">
         <meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport">
-        <!-- ex nihilo || October - November 2021 - April 2022 -->
         <!-- style start -->
         <link href="css/plugins.css" media="all" rel="stylesheet" type="text/css">
         <link href="css/style.css" media="all" rel="stylesheet" type="text/css">
         <!-- style end -->
         <!-- google fonts start -->
-        <link href="https://fonts.googleapis.com/css?family=Raleway:100,200,300,400,500,600,700,800,900" rel="stylesheet" type=
-            "text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         <!-- google fonts end -->
         <style>
-            .border-top,.border-bottom,.border-left,.border-right,.borders{display:none!important}
-            .navbar-bg-switch .container{display:flex;align-items:center;justify-content:space-between}
-            .navbar-header{display:flex;align-items:center;float:none}
-            .main-navigation{margin-left:auto}
-            .logo,.main-navigation-bg .logo{padding-top:0!important;display:flex;align-items:center}
-            .navbar-brand.logo{height:auto!important;padding:10px 0!important;display:flex;align-items:center;float:none}
-            .navbar-brand.logo img{height:36px;width:auto;object-fit:contain;display:block}
-            .navbar-bg-switch.main-navigation-bg .logo-dark{background:transparent!important;padding:0!important;border-radius:0!important;height:36px;filter:invert(1) hue-rotate(180deg) saturate(1.5)}
-            .footer-credits-logo img{background:#161412;padding:6px 14px;border-radius:6px;height:44px;width:auto;object-fit:contain}
-            .main-navigation .navbar-nav li a{padding:12px 15px!important}
-            @media(max-width:767px){.navbar-bg-switch .container{display:block}.navbar-header{justify-content:space-between;width:100%}}
-            .section-all{margin-left:0!important;margin-right:0!important}
-            #footer{padding-bottom:0!important}
-            #footer > .divider-l:last-child{display:none!important}
-            /* tighten excessive template whitespace */
-            .divider-xl{height:56px!important}
-            .divider-l{height:28px!important}
-            .divider-m,.divider-m-2{height:14px!important}
-            @media(max-width:768px){.divider-xl{height:36px!important}.divider-l{height:20px!important}}
-            /* Sura Vie brand gold (#e9e34a / #c9ae00) */
-            .hero-heading span,.hero-subheading span,.color-switch,.item-price,.facts-counter-number,.contact-info-description-img,.main-navigation .navbar-nav li a:hover,.main-navigation .navbar-nav li a.active,.main-navigation-bg .main-navigation .navbar-nav li a:hover,.main-navigation-bg .main-navigation .navbar-nav li a.active{color:#c9ae00!important}
-            .bg-dark .hero-heading span,.bg-dark .hero-subheading span,.bg-dark .item-price,#home .hero-heading span,#home .hero-subheading span,#contact .hero-heading span,#contact .hero-subheading span,#contact .contact-info-description-img{color:#e9e34a!important}
-            .item-button.active,.item-button:hover{border-color:#e9e34a!important;color:#e9e34a!important}
-            .more-button-bg-center,.to-top-arrow{background:#e9e34a!important;color:#161412!important}
-            .to-top-arrow span{color:#161412!important}
-            .testimonial .quote-inner{border-left:3px solid #e9e34a;padding-left:20px}
-            .legendary-gallery figure{padding:6px}
-            .legendary-gallery figcaption .img-caption{background:rgba(22,20,18,.86);color:#e9e34a;padding:6px 12px;border-radius:4px;font-weight:600;letter-spacing:.08em}
-            .wall-images img,.wall-images-reverse img,.img-cover,.gallery-item img{object-fit:cover;aspect-ratio:4/5}
-            .sv-foot{background:#12100e;color:#d6ccbd;padding:64px 0 32px;text-align:left}
-            .sv-foot h4{color:#fff;font-size:18px;font-weight:600;margin-bottom:18px;letter-spacing:.02em}
-            .sv-foot ul{list-style:none;padding:0;margin:0}
-            .sv-foot ul li{margin-bottom:10px;font-size:13px;line-height:1.6}
-            .sv-foot a{color:#b5aa99;text-decoration:none;transition:color .2s}
-            .sv-foot a:hover{color:#e9e34a}
-            .sv-socials{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-            .sv-socials a{width:34px;height:34px;border-radius:50%;background:#24211e;color:#d6ccbd;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
-            .sv-socials a:hover{background:#e9e34a;color:#161412}
-            .sv-foot-btm{border-top:1px solid #2a2622;margin-top:40px;padding-top:22px;font-size:12px;color:#9a8f80}
-            .sv-foot-btm span{color:#e9e34a}
-            .navbar-nav{display:flex;align-items:center}
-            @media(max-width:767px){.navbar-nav{display:block}}
-            .hdr-franchise{background:#e9e34a!important;color:#161412!important;padding:10px 18px!important;border-radius:4px;margin-left:10px;font-weight:700!important;line-height:1!important;white-space:nowrap}
-            .hdr-franchise:hover{background:#d4c82a!important;color:#161412!important}
-            @media(max-width:767px){.hdr-franchise{margin:10px 15px!important;display:inline-block!important}}
+            :root {
+                --brand-dark: #0b1f29;
+                --brand-darker: #07151d;
+                --brand-surface: #122d3b;
+                --brand-light: #f4f7f6;
+                --brand-white: #ffffff;
+                --brand-accent: #ff6b4a;
+                --brand-accent-hover: #e85535;
+                --brand-secondary: #14b8a6;
+                --brand-text-dark: #142731;
+                --brand-text-muted: #526a75;
+                --brand-text-light: #e6f0f2;
+                --brand-text-light-muted: #9eb4be;
+            }
+
+            /* Global typography & base color overhaul */
+            body {
+                font-family: 'Poppins', sans-serif !important;
+                background: var(--brand-light) !important;
+                color: var(--brand-text-dark) !important;
+            }
+            h1, h2, h3, .hero-heading, .brand-logo-text {
+                font-family: 'Playfair Display', serif !important;
+            }
+            h4, h5, h6, p, a, li, span, input, textarea, button {
+                font-family: 'Poppins', sans-serif;
+            }
+
+            /* Remove template outer frame borders */
+            .border-top, .border-bottom, .border-left, .border-right, .borders {
+                display: none !important;
+            }
+
+            /* Section backgrounds */
+            .section-all {
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+            }
+            .bg-light {
+                background: var(--brand-light) !important;
+                color: var(--brand-text-dark) !important;
+            }
+            .bg-dark {
+                background: var(--brand-dark) !important;
+                color: var(--brand-text-light) !important;
+            }
+            .bg-dark p,
+            .bg-dark .item-description,
+            .bg-dark .quote-inner {
+                color: var(--brand-text-light-muted) !important;
+            }
+            .bg-dark .item-name {
+                color: #ffffff !important;
+            }
+            .bg-light p,
+            .bg-light .txt p {
+                color: var(--brand-text-muted) !important;
+            }
+
+            /* Preloader */
+            .preloader-bg {
+                background: var(--brand-darker) !important;
+            }
+            .loader span {
+                border-top-color: var(--brand-accent) !important;
+            }
+
+            /* Navigation */
+            .navbar-bg-switch .container {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .navbar-header {
+                display: flex;
+                align-items: center;
+                float: none;
+            }
+            .main-navigation {
+                margin-left: auto;
+            }
+            .logo, .main-navigation-bg .logo {
+                padding-top: 0 !important;
+                display: flex;
+                align-items: center;
+            }
+            .navbar-brand.logo {
+                height: auto !important;
+                padding: 12px 0 !important;
+                display: flex;
+                align-items: center;
+                float: none;
+                text-decoration: none !important;
+            }
+            .brand-logo-text {
+                font-size: 22px;
+                font-weight: 800;
+                letter-spacing: 0.08em;
+                color: #ffffff;
+                text-transform: uppercase;
+                line-height: 1;
+                transition: color 0.25s ease;
+            }
+            .brand-logo-text span {
+                color: var(--brand-accent);
+            }
+            .navbar-bg-switch.main-navigation-bg {
+                background: rgba(11, 31, 41, 0.96) !important;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+            }
+            .navbar-bg-switch.main-navigation-bg .brand-logo-text {
+                color: #ffffff !important;
+            }
+            .main-navigation .navbar-nav {
+                display: flex;
+                align-items: center;
+            }
+            .main-navigation .navbar-nav li a {
+                padding: 12px 14px !important;
+                color: #eef5f7 !important;
+                font-weight: 500 !important;
+                letter-spacing: 0.04em;
+                transition: color 0.2s ease;
+            }
+            .main-navigation-bg .main-navigation .navbar-nav li a {
+                color: #eef5f7 !important;
+            }
+            .main-navigation .navbar-nav li a:hover,
+            .main-navigation .navbar-nav li a.active,
+            .main-navigation-bg .main-navigation .navbar-nav li a:hover,
+            .main-navigation-bg .main-navigation .navbar-nav li a.active {
+                color: var(--brand-accent) !important;
+            }
+            .hdr-cta {
+                background: var(--brand-accent) !important;
+                color: #ffffff !important;
+                padding: 10px 20px !important;
+                border-radius: 999px !important;
+                margin-left: 10px;
+                font-weight: 600 !important;
+                line-height: 1 !important;
+                white-space: nowrap;
+                transition: background 0.2s ease, transform 0.2s ease !important;
+            }
+            .hdr-cta:hover {
+                background: var(--brand-accent-hover) !important;
+                color: #ffffff !important;
+                transform: translateY(-1px);
+            }
+            @media (max-width: 767px) {
+                .navbar-bg-switch .container { display: block; }
+                .navbar-header { justify-content: space-between; width: 100%; }
+                .main-navigation .navbar-nav { display: block; }
+                .hdr-cta { margin: 10px 15px !important; display: inline-block !important; }
+            }
+
+            /* Hero overlays & slider */
+            .overlay-dark-75:before {
+                background: linear-gradient(135deg, rgba(7, 21, 29, 0.82) 0%, rgba(18, 45, 59, 0.62) 100%) !important;
+            }
+            .parallax-overlay {
+                background: linear-gradient(135deg, rgba(7, 21, 29, 0.85) 0%, rgba(20, 184, 166, 0.32) 100%) !important;
+            }
+            .swiper-slide-controls:hover {
+                color: var(--brand-accent) !important;
+            }
+
+            /* Headings & accents */
+            .hero-heading {
+                color: #ffffff !important;
+            }
+            .hero-heading.hero-heading-dark {
+                color: var(--brand-text-dark) !important;
+            }
+            .bg-dark .hero-heading,
+            .bg-dark .hero-heading.hero-heading-dark {
+                color: #ffffff !important;
+            }
+            .hero-subheading {
+                color: #dce9ee !important;
+            }
+            .hero-subheading.hero-subheading-dark {
+                color: var(--brand-text-muted) !important;
+            }
+            .bg-dark .hero-subheading,
+            .bg-dark .hero-subheading.hero-subheading-dark {
+                color: #c7dce4 !important;
+            }
+            .hero-heading span,
+            .hero-subheading span,
+            .color-switch,
+            .item-price,
+            .facts-counter-number,
+            .contact-info-description-img {
+                color: var(--brand-accent) !important;
+            }
+            .hero-subheading span::before {
+                background: var(--brand-secondary) !important;
+            }
+            .bg-dark .hero-subheading span,
+            .bg-dark .hero-heading span,
+            #home .hero-subheading span,
+            #home .hero-heading span,
+            #contact .hero-heading span,
+            #contact .hero-subheading span,
+            #contact .contact-info-description-img {
+                color: var(--brand-accent) !important;
+            }
+
+            /* Tighter vertical rhythm */
+            .divider-xl { height: 56px !important; }
+            .divider-l { height: 28px !important; }
+            .divider-m, .divider-m-2 { height: 14px !important; }
+            @media (max-width: 768px) {
+                .divider-xl { height: 36px !important; }
+                .divider-l { height: 20px !important; }
+            }
+
+            /* Links & blockquotes */
+            .link-effect {
+                color: var(--brand-secondary) !important;
+                border-bottom: 1px solid var(--brand-secondary);
+            }
+            .link-effect:hover {
+                color: var(--brand-accent) !important;
+                border-bottom-color: var(--brand-accent);
+            }
+            .link-effect-light {
+                color: #ffffff !important;
+                border-bottom-color: var(--brand-accent) !important;
+            }
+            .testimonial .quote-inner {
+                border-left: 4px solid var(--brand-secondary) !important;
+                padding-left: 22px !important;
+                color: var(--brand-text-dark) !important;
+            }
+            .bg-dark .testimonial .quote-inner {
+                border-left-color: var(--brand-accent) !important;
+                color: var(--brand-text-light) !important;
+            }
+
+            /* Timeline counter banner */
+            .timeline-image {
+                background-color: var(--brand-surface) !important;
+            }
+            .intro-years h2,
+            .intro-years h4 {
+                color: #ffffff !important;
+            }
+            .intro-years h3.facts-counter-number {
+                color: var(--brand-accent) !important;
+            }
+
+            /* Menu buttons & items */
+            .item-button {
+                border: 2px solid rgba(255, 255, 255, 0.25) !important;
+                border-radius: 999px !important;
+                color: #e6f0f2 !important;
+                padding: 10px 24px !important;
+                margin: 4px 6px !important;
+                transition: all 0.25s ease !important;
+            }
+            .item-button.active,
+            .item-button:hover {
+                background: var(--brand-accent) !important;
+                border-color: var(--brand-accent) !important;
+                color: #ffffff !important;
+            }
+            .item {
+                background: rgba(255, 255, 255, 0.04);
+                border: 1px solid rgba(255, 255, 255, 0.08);
+                border-radius: 10px;
+                padding: 18px 22px !important;
+                margin-bottom: 16px !important;
+            }
+            .item-divider {
+                border-bottom-color: rgba(20, 184, 166, 0.45) !important;
+            }
+
+            /* Buttons & to-top arrow */
+            .more-button-bg-center,
+            .to-top-arrow {
+                background: var(--brand-accent) !important;
+                color: #ffffff !important;
+                border: none !important;
+            }
+            .more-button-bg-center:hover,
+            .to-top-arrow:hover {
+                background: var(--brand-secondary) !important;
+            }
+            .to-top-arrow span,
+            .more-button-txt-center span,
+            .more-button-txt-center button span {
+                color: #ffffff !important;
+            }
+
+            /* Gallery & images */
+            .legendary-gallery figure {
+                padding: 8px;
+            }
+            .legendary-gallery figure img {
+                border-radius: 10px;
+            }
+            .legendary-gallery figcaption .img-caption {
+                background: rgba(11, 31, 41, 0.9) !important;
+                color: var(--brand-accent) !important;
+                padding: 6px 14px;
+                border-radius: 999px;
+                font-weight: 600;
+                letter-spacing: 0.06em;
+            }
+            .wall-images img,
+            .wall-images-reverse img,
+            .img-cover,
+            .gallery-item img {
+                object-fit: cover;
+                aspect-ratio: 4/5;
+                border-radius: 8px;
+            }
+
+            /* Blog cards */
+            .blog-item .blog-content {
+                background: var(--brand-white) !important;
+                color: var(--brand-text-dark) !important;
+            }
+            .blog-item h2 {
+                color: var(--brand-dark) !important;
+            }
+            .blog-tag {
+                color: var(--brand-secondary) !important;
+                font-weight: 600;
+            }
+            .blog-tag.blog-more {
+                background: var(--brand-dark) !important;
+                color: #ffffff !important;
+                padding: 8px 18px !important;
+                border-radius: 999px !important;
+                display: inline-block;
+                transition: background 0.2s ease;
+            }
+            .blog-tag.blog-more:hover {
+                background: var(--brand-accent) !important;
+                color: #ffffff !important;
+            }
+
+            /* News & contact modals */
+            .news-modal .modal-content {
+                background: var(--brand-light) !important;
+                color: var(--brand-text-dark) !important;
+            }
+            .blog-quote p span {
+                color: var(--brand-accent) !important;
+            }
+            .contact-modal {
+                background: var(--brand-dark) !important;
+                color: #ffffff !important;
+            }
+            .contact-modal .hero-heading-dark {
+                color: #ffffff !important;
+            }
+            .contact-modal .hero-subheading-dark {
+                color: #c7dce4 !important;
+            }
+            .contact-modal input,
+            .contact-modal textarea {
+                border-bottom-color: rgba(255, 255, 255, 0.35) !important;
+                color: #ffffff !important;
+            }
+            .contact-modal input:focus,
+            .contact-modal textarea:focus {
+                border-bottom-color: var(--brand-accent) !important;
+            }
+            .contact-modal-closer span {
+                color: var(--brand-accent) !important;
+            }
+
+            /* Footer */
+            #footer {
+                padding-bottom: 0 !important;
+            }
+            #footer > .divider-l:last-child {
+                display: none !important;
+            }
+            .sv-foot {
+                background: var(--brand-darker);
+                color: var(--brand-text-light);
+                padding: 64px 0 32px;
+                text-align: left;
+            }
+            .sv-foot h4 {
+                color: #ffffff;
+                font-size: 16px;
+                font-weight: 600;
+                margin-bottom: 18px;
+                letter-spacing: 0.04em;
+                text-transform: uppercase;
+            }
+            .sv-foot ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+            .sv-foot ul li {
+                margin-bottom: 10px;
+                font-size: 13px;
+                line-height: 1.6;
+                color: var(--brand-text-light-muted);
+            }
+            .sv-foot a {
+                color: var(--brand-text-light-muted);
+                text-decoration: none;
+                transition: color 0.2s;
+            }
+            .sv-foot a:hover {
+                color: var(--brand-accent);
+            }
+            .sv-socials {
+                display: flex;
+                gap: 10px;
+                margin-top: 18px;
+                flex-wrap: wrap;
+            }
+            .sv-socials a {
+                width: 36px;
+                height: 36px;
+                border-radius: 50%;
+                background: var(--brand-surface);
+                color: #ffffff;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 13px;
+                transition: all 0.2s ease;
+            }
+            .sv-socials a:hover {
+                background: var(--brand-accent);
+                color: #ffffff;
+                transform: translateY(-2px);
+            }
+            .sv-foot-btm {
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
+                margin-top: 40px;
+                padding-top: 22px;
+                font-size: 13px;
+                color: var(--brand-text-light-muted);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .sv-foot-btm span {
+                color: var(--brand-accent);
+                font-weight: 600;
+            }
+            .kads-credit {
+                color: #e6f0f2;
+                font-size: 13px;
+                font-weight: 500;
+            }
+            .kads-credit strong {
+                color: var(--brand-secondary);
+                font-weight: 700;
+            }
         </style>
     </head>
     <body>
@@ -77,2287 +494,1145 @@
             </div>
         </div>
         <!-- preloader end -->
-        <!-- border top start -->
-        <div class="border-top top-position"></div>
-        <!-- border top end -->
-        <!-- border left start -->
-        <div class="border-left left-position"></div>
-        <!-- border left end -->
-        <!-- border right start -->
-        <div class="border-right right-position"></div>
-        <!-- border right end -->
-        <!-- border bottom start -->
-        <div class="border-bottom bottom-position"></div>
-        <!-- border bottom end -->
         <!-- navigation start -->
         <nav class="navbar navbar-fixed-top navbar-bg-switch">
-            <!-- container start -->
             <div class="container">
                 <div class="navbar-header fadeIn-element">
-                    <!-- logo start -->
                     <div class="logo">
-                        <a class="navbar-brand logo" href="#">
-                            <!-- logo light start -->
-                            <img alt="Sura Vie Logo" class="logo-light" src="img/suravie/logo.png">
-                            <!-- logo light end -->
-                            <!-- logo dark start -->
-                            <img alt="Sura Vie Logo" class="logo-dark" src="img/suravie/logo.png">
-                            <!-- logo dark end -->
+                        <a class="navbar-brand logo" href="#home">
+                            <span class="brand-logo-text">Demo <span>Bistro</span></span>
                         </a>
                     </div>
-                    <!-- logo end -->
                 </div>
-                <!-- main navigation start -->
                 <div class="main-navigation fadeIn-element">
                     <div class="navbar-header">
-                        <button aria-expanded="false" class="navbar-toggle collapsed" data-target="#navbar-collapse" data-toggle="collapse" type="button"><span class="sr-only">Toggle
-                        navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span></button>
+                        <button aria-expanded="false" class="navbar-toggle collapsed" data-target="#navbar-collapse" data-toggle="collapse" type="button">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
                     </div>
                     <div class="collapse navbar-collapse" id="navbar-collapse">
-                        <!-- menu start -->
                         <ul class="nav navbar-nav navbar-right">
-                            <li>
-                                <a href="#home">Home</a>
-                            </li>
-                            <li>
-                                <a href="#about">About</a>
-                            </li>
-                            <li>
-                                <a href="#menu">Category</a>
-                            </li>
-                            <li>
-                                <a href="#works">Menu</a>
-                            </li>
-                            <li>
-                                <a href="#inside">Reviews</a>
-                            </li>
-                            <li>
-                                <a href="#blog">Blog</a>
-                            </li>
-                            <li>
-                                <a href="#contact">Contact</a>
-                            </li>
-                            <li>
-                                <a class="hdr-franchise" href="#contact">Franchise Enquiry ↗</a>
-                            </li>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#menu">Gallery</a></li>
+                            <li><a href="#works">Menu</a></li>
+                            <li><a href="#inside">Reviews</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a class="hdr-cta" href="#contact">Book a Table &#8599;</a></li>
                         </ul>
-                        <!-- menu end -->
                     </div>
                 </div>
-                <!-- main navigation end -->
             </div>
-            <!-- container end -->
         </nav>
         <!-- navigation end -->
+
         <!-- home start -->
         <div class="upper-page" id="home">
-            <!-- dots start -->
-            <div class="dots">
-                <div class="the-dots"></div>
-            </div>
-            <div class="dots-reverse">
-                <div class="the-dots"></div>
-            </div>
-            <!-- dots end -->
-            <!-- hero bg start -->
+            <div class="dots"><div class="the-dots"></div></div>
+            <div class="dots-reverse"><div class="the-dots"></div></div>
             <div class="hero-fullscreen">
                 <div class="hero-fullscreen-FIX">
                     <div class="hero-bg">
-                        <!-- hero slider wrapper start -->
                         <div class="swiper-container-wrapper">
-                            <!-- swiper container start -->
                             <div class="swiper-container">
-                                <!-- swiper wrapper start -->
                                 <div class="swiper-wrapper">
-                                    <!-- swiper slider item start -->
+                                    <!-- Slide 1 -->
                                     <div class="swiper-slide">
                                         <div class="swiper-slide-inner" data-swiper-parallax="50%">
-                                            <!-- swiper slider item IMG start -->
-                                            <div class="swiper-slide-inner-bg bg-img-1">
-                                            </div>
-                                            <!-- swiper slider item IMG end -->
-                                            <!-- overlay start -->
+                                            <div class="swiper-slide-inner-bg bg-img-1"></div>
                                             <div class="overlay overlay-dark-75"></div>
-                                            <!-- overlay end -->
-                                            <!-- swiper slider item txt start -->
                                             <div class="swiper-slide-inner-txt">
-                                                <!-- section subtitle start -->
-                                                <a href="#">
+                                                <a href="#works">
                                                     <h2 class="hero-subheading hero-subheading-home fadeIn-element introduction">
-                                                        <span>Our best menu, authentic</span>
+                                                        <span>Lorem ipsum dolor sit amet</span>
                                                     </h2>
                                                 </a>
-                                                <!-- section subtitle end -->
-                                                <!-- divider start -->
                                                 <div class="divider-m"></div>
-                                                <!-- divider end -->
-                                                <!-- section title start -->
                                                 <h1 class="hero-heading hero-heading-home fadeIn-element introduction">
-                                                    Sura <span>Vie</span>                                                
+                                                    Demo <span>Bistro</span>
                                                 </h1>
-                                                <!-- section title end -->
                                             </div>
-                                            <!-- swiper slider item txt end -->
                                         </div>
                                     </div>
-                                    <!-- swiper slider item end -->
-                                    <!-- swiper slider item start -->
+                                    <!-- Slide 2 -->
                                     <div class="swiper-slide">
                                         <div class="swiper-slide-inner" data-swiper-parallax="50%">
-                                            <!-- swiper slider item IMG start -->
-                                            <div class="swiper-slide-inner-bg bg-img-2">
-                                            </div>
-                                            <!-- swiper slider item IMG end -->
-                                            <!-- overlay start -->
+                                            <div class="swiper-slide-inner-bg bg-img-2"></div>
                                             <div class="overlay overlay-dark-75"></div>
-                                            <!-- overlay end -->
-                                            <!-- swiper slider item txt start -->
                                             <div class="swiper-slide-inner-txt">
-                                                <!-- section subtitle start -->
-                                                <a href="#">
+                                                <a href="#about">
                                                     <h2 class="hero-subheading hero-subheading-home fadeIn-element introduction">
-                                                        <span>Welcome to Suravie</span>
+                                                        <span>Placeholder tagline goes here</span>
                                                     </h2>
                                                 </a>
-                                                <!-- section subtitle end -->
-                                                <!-- divider start -->
                                                 <div class="divider-m"></div>
-                                                <!-- divider end -->
-                                                <!-- section title start -->
                                                 <h1 class="hero-heading hero-heading-home fadeIn-element introduction">
-                                                    Live it <span>up!</span>                                                
+                                                    Fresh <span>Vibes</span>
                                                 </h1>
-                                                <!-- section title end -->
                                             </div>
-                                            <!-- swiper slider item txt end -->
                                         </div>
                                     </div>
-                                    <!-- swiper slider item end -->
-                                    <!-- swiper slider item start -->
+                                    <!-- Slide 3 -->
                                     <div class="swiper-slide">
                                         <div class="swiper-slide-inner" data-swiper-parallax="50%">
-                                            <!-- swiper slider item IMG start -->
-                                            <div class="swiper-slide-inner-bg bg-img-3">
-                                            </div>
-                                            <!-- swiper slider item IMG end -->
-                                            <!-- overlay start -->
+                                            <div class="swiper-slide-inner-bg bg-img-3"></div>
                                             <div class="overlay overlay-dark-75"></div>
-                                            <!-- overlay end -->
-                                            <!-- swiper slider item txt start -->
                                             <div class="swiper-slide-inner-txt">
-                                                <!-- section subtitle start -->
-                                                <a href="#">
+                                                <a href="#works">
                                                     <h2 class="hero-subheading hero-subheading-home fadeIn-element introduction">
-                                                        <span>20 Years of Craft</span>
+                                                        <span>Sample headline for showcase</span>
                                                     </h2>
                                                 </a>
-                                                <!-- section subtitle end -->
-                                                <!-- divider start -->
                                                 <div class="divider-m"></div>
-                                                <!-- divider end -->
-                                                <!-- section title start -->
                                                 <h1 class="hero-heading hero-heading-home fadeIn-element introduction">
-                                                    Tandoor &amp; <span>Dim Sum</span>                                                
+                                                    Lorem &amp; <span>Ipsum</span>
                                                 </h1>
-                                                <!-- section title end -->
                                             </div>
-                                            <!-- swiper slider item txt end -->
                                         </div>
                                     </div>
-                                    <!-- swiper slider item end -->
-                                    <!-- swiper slider item start -->
+                                    <!-- Slide 4 -->
                                     <div class="swiper-slide">
                                         <div class="swiper-slide-inner" data-swiper-parallax="50%">
-                                            <!-- swiper slider item IMG start -->
-                                            <div class="swiper-slide-inner-bg bg-img-4">
-                                            </div>
-                                            <!-- swiper slider item IMG end -->
-                                            <!-- overlay start -->
+                                            <div class="swiper-slide-inner-bg bg-img-4"></div>
                                             <div class="overlay overlay-dark-75"></div>
-                                            <!-- overlay end -->
-                                            <!-- swiper slider item txt start -->
                                             <div class="swiper-slide-inner-txt">
-                                                <!-- section subtitle start -->
-                                                <a href="#">
+                                                <a href="#contact">
                                                     <h2 class="hero-subheading hero-subheading-home fadeIn-element introduction">
-                                                        <span>Pacific Mall, NSP — New Delhi</span>
+                                                        <span>123 Sample Street, Demo City</span>
                                                     </h2>
                                                 </a>
-                                                <!-- section subtitle end -->
-                                                <!-- divider start -->
                                                 <div class="divider-m"></div>
-                                                <!-- divider end -->
-                                                <!-- section title start -->
                                                 <h1 class="hero-heading hero-heading-home fadeIn-element introduction">
-                                                    Eight <span>Worlds</span>                                                
+                                                    Sample <span>Kitchen</span>
                                                 </h1>
-                                                <!-- section title end -->
                                             </div>
-                                            <!-- swiper slider item txt end -->
                                         </div>
                                     </div>
-                                    <!-- swiper slider item end -->
                                 </div>
-                                <!-- swiper wrapper end -->   
                             </div>
-                            <!-- swiper container end -->
                         </div>
-                        <!-- hero slider wrapper end -->
-                        <!-- swiper slider controls start -->
                         <div class="hero-slider-bg-controls fadeIn-element introduction">
-                            <div class="swiper-slide-controls slide-prev">
-                                <div class="ion-ios-arrow-left"></div>
-                            </div>
-                            <div class="swiper-slide-controls slide-next">
-                                <div class="ion-ios-arrow-right"></div>
-                            </div>
+                            <div class="swiper-slide-controls slide-prev"><div class="ion-ios-arrow-left"></div></div>
+                            <div class="swiper-slide-controls slide-next"><div class="ion-ios-arrow-right"></div></div>
                         </div>
-                        <!-- swiper slider controls end -->
-                        <!-- swiper slider pagination start -->
                         <div class="swiper-slide-pagination fadeIn-element introduction"></div>
-                        <!-- swiper slider pagination end -->
-                        <!-- swiper slider play-pause start -->
                         <div class="swiper-slide-controls-play-pause-wrapper swiper-slide-controls-play-pause slider-on-off fadeIn-element introduction">
-                            <div class="slider-on-off-switch">
-                                <i class="ion-ios-play"></i>                            
-                            </div>
-                            <!-- swiper slider progress start -->
+                            <div class="slider-on-off-switch"><i class="ion-ios-play"></i></div>
                             <div class="slider-progress-bar">
                                 <span>
                                     <svg class="circle-svg" height="50" width="50">
-                                        <circle class="circle" cx="25" cy="25" fill="none" r="24" stroke="#e0e0e0" stroke-width="2"></circle>
+                                        <circle class="circle" cx="25" cy="25" fill="none" r="24" stroke="#ff6b4a" stroke-width="2"></circle>
                                     </svg>
                                 </span>
                             </div>
-                            <!-- swiper slider progress end -->
                         </div>
-                        <!-- swiper slider play-pause end -->
                     </div>
                 </div>
             </div>
-            <!-- hero bg end -->
-            <!-- center container start -->
-            <!-- center container end -->
-            <!-- waves start -->
             <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
                 viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
                 <defs>
                     <path id="gentle-wave-1" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
                 </defs>
                 <g class="parallax">
-                    <use xlink:href="#gentle-wave-1" x="48" y="0" fill="rgba(255, 255, 255, 0.7" />
-                    <use xlink:href="#gentle-wave-1" x="48" y="3" fill="rgba(233, 227, 74, 0.55)" />
-                    <use xlink:href="#gentle-wave-1" x="48" y="5" fill="rgba(255, 255, 255, 0.3)" />
-                    <use xlink:href="#gentle-wave-1" x="48" y="7" fill="#fff" />
+                    <use xlink:href="#gentle-wave-1" x="48" y="0" fill="rgba(255, 107, 74, 0.45)" />
+                    <use xlink:href="#gentle-wave-1" x="48" y="3" fill="rgba(20, 184, 166, 0.45)" />
+                    <use xlink:href="#gentle-wave-1" x="48" y="5" fill="rgba(244, 247, 246, 0.5)" />
+                    <use xlink:href="#gentle-wave-1" x="48" y="7" fill="#f4f7f6" />
                 </g>
             </svg>
-            <!-- waves end -->
         </div>
         <!-- home end -->
+
         <!-- about start -->
         <section id="about" class="section-all bg-light">
-            <!-- divider start -->
             <div class="divider-xl"></div>
-            <!-- divider end -->
-            <!-- container start -->
             <div class="container">
-                <!-- row start -->
                 <div class="row">
-                    <!-- about wall start -->
                     <div class="wall-images">
-                        <img alt="Sura Vie Dish" class="wall-photo-1" src="img/suravie/1.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-2" src="img/suravie/2.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-3" src="img/suravie/3.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-4" src="img/suravie/4.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-5" src="img/suravie/5.jpeg"> 
-                        <img alt="Sura Vie Dish" class="wall-photo-6" src="img/suravie/6.jpeg">
+                        <img alt="Dummy Dish 1" class="wall-photo-1" src="img/suravie/1.jpeg">
+                        <img alt="Dummy Dish 2" class="wall-photo-2" src="img/suravie/2.jpeg">
+                        <img alt="Dummy Dish 3" class="wall-photo-3" src="img/suravie/3.jpeg">
+                        <img alt="Dummy Dish 4" class="wall-photo-4" src="img/suravie/4.jpeg">
+                        <img alt="Dummy Dish 5" class="wall-photo-5" src="img/suravie/5.jpeg">
+                        <img alt="Dummy Dish 6" class="wall-photo-6" src="img/suravie/6.jpeg">
                     </div>
-                    <!-- about wall end -->
                 </div>
-                <!-- row end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- about wall start -->
                     <div class="wall-images-reverse">
-                        <img alt="Sura Vie Dish" class="wall-photo-1" src="img/suravie/7.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-2" src="img/suravie/5.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-3" src="img/suravie/6.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-4" src="img/suravie/1.jpeg">
-                        <img alt="Sura Vie Dish" class="wall-photo-5" src="img/suravie/3.jpeg"> 
-                        <img alt="Sura Vie Dish" class="wall-photo-6" src="img/suravie/4.jpeg">
+                        <img alt="Dummy Dish 7" class="wall-photo-1" src="img/suravie/7.jpeg">
+                        <img alt="Dummy Dish 5" class="wall-photo-2" src="img/suravie/5.jpeg">
+                        <img alt="Dummy Dish 6" class="wall-photo-3" src="img/suravie/6.jpeg">
+                        <img alt="Dummy Dish 1" class="wall-photo-4" src="img/suravie/1.jpeg">
+                        <img alt="Dummy Dish 3" class="wall-photo-5" src="img/suravie/3.jpeg">
+                        <img alt="Dummy Dish 4" class="wall-photo-6" src="img/suravie/4.jpeg">
                     </div>
-                    <!-- about wall end -->
                 </div>
-                <!-- row end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- section subtitle start -->
                         <h2 class="hero-subheading hero-subheading-dark">
-                            <span>01.</span>Why choose us
+                            <span>01.</span>About placeholder
                         </h2>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section title start -->
                         <h2 class="hero-heading hero-heading-dark">
-                            Sura <span>Vie</span>
+                            Demo <span>Bistro</span>
                         </h2>
-                        <!-- section title end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- quote start -->
                         <div class="testimonial">
                             <div class="inner">
                                 <div class="quote">
                                     <blockquote class="quote-inner">
-                                        From slow-simmered North Indian classics to hand-folded dim sum, fiery sizzlers, and vibrant bowls — Welcome to Suravie, Where Flavor Meets Elegance!
+                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
                                     </blockquote>
                                 </div>
                             </div>
                         </div>
-                        <!-- quote end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-md-6 col-all">
-                        <!-- section subtitle start -->
-                        <h4>
-                            <span class="color-switch">20 Years</span> of Craft                          
-                        </h4>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
+                        <h4><span class="color-switch">Sample Title</span> One</h4>
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section txt start -->
                         <div class="txt">
                             <p>
-                                With two decades of culinary craft in restaurant and food services, Sura Vie blends tradition with innovation at <a class="link-effect" href="#contact">Pacific Mall, NSP, Pitampura</a>.
+                                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur at <a class="link-effect" href="#contact">123 Sample Street, Demo City</a>.
                             </p>
                         </div>
-                        <!-- section txt end -->
-                        <!-- divider start -->
                         <div class="divider-l visible-mobile-devices"></div>
-                        <!-- divider end -->
                     </div>
-                    <!-- col end -->
-                    <!-- col start -->
                     <div class="col-md-6 col-all">
-                        <!-- section subtitle start -->
-                        <h4>
-                            <span class="color-switch">Our Best</span> Menu                         
-                        </h4>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
+                        <h4><span class="color-switch">Sample Title</span> Two</h4>
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section txt start -->
                         <div class="txt">
                             <p>
-                                From handpicked ingredients to handcrafted recipes, flavor, and finesse — step into a world of warm hospitality and <a class="link-effect" href="#works">food that speaks to the soul</a>.
+                                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est <a class="link-effect" href="#works">explore our dummy menu</a>.
                             </p>
                         </div>
-                        <!-- section txt end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
-            <!-- divider start -->
-            <!-- divider end -->
+            <div class="divider-xl"></div>
         </section>
         <!-- about end -->
-        <!-- timeline IMG start -->
+
+        <!-- timeline counter start -->
         <div class="timeline-image">
-            <!-- intro start -->
             <div class="intro-years">
-                <!-- section subtitle start -->
-                <h2>
-                    Crafting flavours for
-                </h2>
-                <!-- section subtitle end -->
-                <!-- section title start -->
-                <h3 class="facts-counter-number">
-                    20
-                </h3>
-                <!-- section title end -->
-                <!-- section subtitle start -->
-                <h4>
-                    Years
-                </h4>
-                <!-- section subtitle end -->
+                <h2>Lorem ipsum dolor for</h2>
+                <h3 class="facts-counter-number">15</h3>
+                <h4>Years</h4>
             </div>
-            <!-- intro end -->
         </div>
-        <!-- timeline IMG end -->
-        <!-- works start -->
+        <!-- timeline counter end -->
+
+        <!-- menu / works start -->
         <section id="works" class="section-all bg-dark">
-            <!-- divider start -->
             <div class="divider-xl"></div>
-            <!-- divider end -->
-            <!-- container start -->
             <div class="container">
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- section subtitle start -->
                         <h2 class="hero-subheading hero-subheading-dark">
-                            <span>03.</span>Our best menu, authentic
+                            <span>02.</span>Dummy menu showcase
                         </h2>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section title start -->
                         <h2 class="hero-heading hero-heading-dark">
-                            Try Out <span>Special Offer</span>
+                            Sample <span>Specials</span>
                         </h2>
-                        <!-- section title end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->   
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- items selector start -->
                         <div class="item-selector">
-                            <a href="#" class="item-button" data-target="menu-1">Tandoor &amp; Dinner</a>
-                            <a href="#" class="item-button" data-target="menu-2">Dim Sum &amp; Bowls</a>
-                            <a href="#" class="item-button" data-target="menu-3">Pizza, Cakes &amp; Shakes</a>
+                            <a href="#" class="item-button active" data-target="menu-1">Category One</a>
+                            <a href="#" class="item-button" data-target="menu-2">Category Two</a>
+                            <a href="#" class="item-button" data-target="menu-3">Category Three</a>
                         </div>
-                        <!-- items selector end -->
-                        <!-- divider start -->
                         <div class="divider-l"></div>
-                        <!-- divider end -->
-                        <!-- items group 1 start -->
+
+                        <!-- Menu Group 1 -->
                         <div class="menu menu-visible" id="menu-1">
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Lalla Mussa Dal</h3>
+                                    <h3 class="item-name">Lorem Dish Alpha</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹495</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$14</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Signature slow-simmered black lentils finished with cream, ginger juliennes &amp; butter.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Rawalpindi Paneer Tikka</h3>
+                                    <h3 class="item-name">Ipsum Special Beta</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹525</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$18</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Char-grilled cottage cheese marinated in aromatic spices, served with mint chutney.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Malai Chicken Tikka</h3>
+                                    <h3 class="item-name">Dolor Grill Gamma</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹595</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$22</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Tender tandoor-roasted chicken morsels glazed with cashew, cream &amp; white pepper.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Saffron Dum Biryani</h3>
+                                    <h3 class="item-name">Amet Classic Delta</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹625</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$20</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Layered basmati rice, whole spices, and sealed-pot aromas served with house raita.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.</p>
                             </div>
                         </div>
-                        <!-- items group 1 end -->
-                        <!-- items group 2 start -->
+
+                        <!-- Menu Group 2 -->
                         <div class="menu" id="menu-2">
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Steaming Asian Sizzler</h3>
+                                    <h3 class="item-name">Sample Bowl One</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹645</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$15</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Wok-tossed noodles, crispy bites &amp; sautéed greens served on a sizzling hot platter.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Handcrafted Dim Sum</h3>
+                                    <h3 class="item-name">Sample Bowl Two</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹445</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$17</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Delicate steamed parcels folded to order, served with fiery red chilli &amp; garlic dips.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Santa Fe Crunch Salad</h3>
+                                    <h3 class="item-name">Sample Salad Three</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹425</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$12</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Crisp shredded greens, roasted peanuts &amp; house dressing in a vibrant bowl.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Signature Ramen Bowl</h3>
+                                    <h3 class="item-name">Sample Platter Four</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹545</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$19</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Rich broth, noodles, bok choy, asparagus, crispy nori &amp; soft-boiled egg.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil.</p>
                             </div>
                         </div>
-                        <!-- items group 2 end -->
-                        <!-- items group 3 start -->
+
+                        <!-- Menu Group 3 -->
                         <div class="menu" id="menu-3">
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Stone-Baked Pizza</h3>
+                                    <h3 class="item-name">Demo Dessert One</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹545</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$9</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Artisanal thin crust topped with fresh mozzarella, basil &amp; fire-roasted vegetables.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Momos Platter</h3>
+                                    <h3 class="item-name">Demo Dessert Two</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹395</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$11</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Steamed &amp; pan-seared dumplings served with smoky Tibetan-style chilli dip.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Et harum quidem rerum facilis est et expedita distinctio nam libero tempore.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Signature Shakes</h3>
+                                    <h3 class="item-name">Demo Beverage Three</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹295</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$7</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Handcrafted thick shakes and citrus coolers garnished with fresh orange &amp; mint.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe.</p>
                             </div>
                             <div class="item">
                                 <div class="item-wrapper">
-                                    <!-- section title start -->
-                                    <h3 class="item-name">Artisanal Cakes</h3>
+                                    <h3 class="item-name">Demo Shake Four</h3>
                                     <span class="item-divider"></span>
-                                    <span class="item-price">₹345</span>
-                                    <!-- section title end -->
+                                    <span class="item-price">$8</span>
                                 </div>
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="item-description">Indulgent chocolate &amp; seasonal pastry slices crafted fresh in our dessert kitchen.</p>
-                                <!-- section txt end -->
+                                <p class="item-description">Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus.</p>
                             </div>
                         </div>
-                        <!-- items group 3 end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-xl"></div>
-                <!-- divider end -->
             </div>
-            <!-- container end -->
         </section>
-        <!-- works end -->
-        <!-- works start -->
+        <!-- menu / works end -->
+
+        <!-- gallery start -->
         <section id="menu" class="bg-light">
-            <h6>Placeholder</h6>
-            <!-- divider start -->
+            <h6>Gallery Placeholder</h6>
             <div class="divider-m-2"></div>
-            <!-- divider end -->
-            <!-- container start -->
             <div class="container-fluid">
-                <!-- row start -->
                 <div class="row">
-                    <!-- photoSwipe start -->
                     <div class="legendary-gallery">
-                        <!-- gallery item 1 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/1.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/1.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/1.jpeg"><img alt="Sample Item 1" class="img-responsive" src="img/suravie/1.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Pizza</span>
+                                <span class="img-caption">Sample 01</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 1 end -->
-                        <!-- gallery item 2 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/2.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/2.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/2.jpeg"><img alt="Sample Item 2" class="img-responsive" src="img/suravie/2.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Santa Fe Salad</span>
+                                <span class="img-caption">Sample 02</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 2 end -->
-                        <!-- gallery item 3 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/3.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/3.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/3.jpeg"><img alt="Sample Item 3" class="img-responsive" src="img/suravie/3.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Cakes</span>
+                                <span class="img-caption">Sample 03</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 3 end -->
-                        <!-- gallery item 4 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/4.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/4.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/4.jpeg"><img alt="Sample Item 4" class="img-responsive" src="img/suravie/4.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Momos</span>
+                                <span class="img-caption">Sample 04</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 4 end -->
-                        <!-- gallery item 5 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/5.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/5.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/5.jpeg"><img alt="Sample Item 5" class="img-responsive" src="img/suravie/5.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Dinner</span>
+                                <span class="img-caption">Sample 05</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 5 end -->
-                        <!-- gallery item 6 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/6.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/6.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/6.jpeg"><img alt="Sample Item 6" class="img-responsive" src="img/suravie/6.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Dim Sum</span>
+                                <span class="img-caption">Sample 06</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 6 end -->
-                        <!-- gallery item 7 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1279x1600" href="img/suravie/7.jpeg"><img alt="Image description" class="img-responsive" src="img/suravie/7.jpeg"></a>
+                            <a data-size="1279x1600" href="img/suravie/7.jpeg"><img alt="Sample Item 7" class="img-responsive" src="img/suravie/7.jpeg"></a>
                             <figcaption>
-                                <span class="img-caption">Tandoor</span>
+                                <span class="img-caption">Sample 07</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 7 end -->
-                        <!-- gallery item 8 start -->
                         <figure class="col-sm-6 col-md-3 hover-effect-img move-down">
-                            <a data-size="1376x768" href="img/suravie/stylebanner.png"><img alt="Image description" class="img-responsive" src="img/suravie/stylebanner.png"></a>
+                            <a data-size="1376x768" href="img/suravie/stylebanner.png"><img alt="Sample Item 8" class="img-responsive" src="img/suravie/stylebanner.png"></a>
                             <figcaption>
-                                <span class="img-caption">Shakes</span>
+                                <span class="img-caption">Sample 08</span>
                                 <div class="hover-effect"></div>
                                 <div class="hover-icons">
-                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a> <a class="iw-slide-left ion-share" href="#"></a>
+                                    <a class="iw-slide-right ion-ios-plus-empty" href="#"></a>
+                                    <a class="iw-slide-left ion-share" href="#"></a>
                                 </div>
                             </figcaption>
                         </figure>
-                        <!-- gallery item 8 end -->
                     </div>
-                    <!-- photoSwipe end -->
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
         </section>
-        <!-- works end -->
-        <!-- blank start -->
+        <!-- gallery end -->
+
+        <!-- video parallax start -->
         <section id="blank" class="section-all">
-            <h6>Placeholder</h6>
-            <!-- container start -->
+            <h6>Video Section</h6>
             <div class="container-fluid">
-                <!-- row start -->
                 <div class="row">
-                    <!-- parallax wrapper start -->
                     <div class="parallax parallax-all parallax-blank" data-parallax-speed="0.75">
-                        <!-- parallax borders start -->
-                        <div class="borders"></div>
-                        <!-- parallax borders end -->
-                        <!-- parallax overlay start -->
                         <div class="parallax-overlay"></div>
-                        <!-- parallax overlay end -->
-                        <!-- parallax content start -->
                         <div class="parallax-content">
-                            <!-- button start -->
                             <div class="more-wraper-center">
                                 <a data-lity="" href="https://www.youtube.com/watch?v=X_7P4YmkfY8">
                                     <div class="more-button-bg-center more-button-circle"></div>
                                     <div class="more-button-txt-center">
-                                        <span>Watch Video</span>
+                                        <span>Watch Demo</span>
                                     </div>
                                 </a>
                             </div>
-                            <!-- button end -->
                         </div>
-                        <!-- parallax content end -->
-                        <!-- waves start -->
                         <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
                             viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
                             <defs>
                                 <path id="gentle-wave-4" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
                             </defs>
                             <g class="parallax">
-                                <use xlink:href="#gentle-wave-4" x="48" y="0" fill="rgba(255, 255, 255, 0.7" />
-                                <use xlink:href="#gentle-wave-4" x="48" y="3" fill="rgba(233, 227, 74, 0.55)" />
-                                <use xlink:href="#gentle-wave-4" x="48" y="5" fill="rgba(255, 255, 255, 0.3)" />
-                                <use xlink:href="#gentle-wave-4" x="48" y="7" fill="#fff" />
+                                <use xlink:href="#gentle-wave-4" x="48" y="0" fill="rgba(255, 107, 74, 0.45)" />
+                                <use xlink:href="#gentle-wave-4" x="48" y="3" fill="rgba(20, 184, 166, 0.45)" />
+                                <use xlink:href="#gentle-wave-4" x="48" y="5" fill="rgba(244, 247, 246, 0.5)" />
+                                <use xlink:href="#gentle-wave-4" x="48" y="7" fill="#f4f7f6" />
                             </g>
                         </svg>
-                        <!-- waves end -->
                     </div>
-                    <!-- parallax wrapper end -->
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
         </section>
-        <!-- blank end -->
-        <!-- inside start -->
+        <!-- video parallax end -->
+
+        <!-- reviews start -->
         <section id="inside" class="section-all bg-light">
-            <!-- divider start -->
             <div class="divider-xl"></div>
-            <!-- divider end -->
-            <!-- container start -->
             <div class="container">
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- section subtitle start -->
                         <h2 class="hero-subheading hero-subheading-dark">
-                            <span>05.</span>Our customers' feedback
+                            <span>03.</span>Sample testimonials
                         </h2>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section title start -->
                         <h2 class="hero-heading hero-heading-dark">
                             Guest <span>Reviews</span>
                         </h2>
-                        <!-- section title end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- quote start -->
                         <div class="testimonial testimonial-bottom">
                             <div class="inner">
                                 <div class="quote">
                                     <blockquote class="quote-inner">
-                                        “Every course felt thoughtfully prepared—from the smoky tandoori starters and signature Lalla Mussa Dal to the steaming sizzlers. Warm service and a vibrant atmosphere for a family dinner.” — Aarav Sharma &amp; Meera Kapoor
+                                        &ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.&rdquo; &mdash; John Doe &amp; Jane Smith
                                     </blockquote>
                                 </div>
                             </div>
                         </div>
-                        <!-- quote end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-sm-12">
-                        <!-- IMG carousel start -->
                         <div class="owl-carousel owl-carousel-inside popup-photo-gallery">
-                            <!-- carousel img item 1 start -->
                             <div class="carousel-img-item hover-effect-img">
-                                <div class="hover-icons">
-                                    <a class="ion-ios-plus-empty" href="img/suravie/1.jpeg"></a>
-                                </div>
+                                <div class="hover-icons"><a class="ion-ios-plus-empty" href="img/suravie/1.jpeg"></a></div>
                                 <div class="inside-img-item-1 carousel-img-item-all"></div>
                                 <div class="hover-effect the-team"></div>
                             </div>
-                            <!-- carousel img item 1 end -->
-                            <!-- carousel img item 2 start -->
                             <div class="carousel-img-item hover-effect-img">
-                                <div class="hover-icons">
-                                    <a class="ion-ios-plus-empty" href="img/suravie/2.jpeg"></a>
-                                </div>
+                                <div class="hover-icons"><a class="ion-ios-plus-empty" href="img/suravie/2.jpeg"></a></div>
                                 <div class="inside-img-item-2 carousel-img-item-all"></div>
                                 <div class="hover-effect the-team"></div>
                             </div>
-                            <!-- carousel img item 2 end -->
-                            <!-- carousel img item 3 start -->
                             <div class="carousel-img-item hover-effect-img">
-                                <div class="hover-icons">
-                                    <a class="ion-ios-plus-empty" href="img/suravie/5.jpeg"></a>
-                                </div>
+                                <div class="hover-icons"><a class="ion-ios-plus-empty" href="img/suravie/5.jpeg"></a></div>
                                 <div class="inside-img-item-3 carousel-img-item-all"></div>
                                 <div class="hover-effect the-team"></div>
                             </div>
-                            <!-- carousel img item 3 end -->
-                            <!-- carousel img item 4 start -->
                             <div class="carousel-img-item hover-effect-img">
-                                <div class="hover-icons">
-                                    <a class="ion-ios-plus-empty" href="img/suravie/6.jpeg"></a>
-                                </div>
+                                <div class="hover-icons"><a class="ion-ios-plus-empty" href="img/suravie/6.jpeg"></a></div>
                                 <div class="inside-img-item-4 carousel-img-item-all"></div>
                                 <div class="hover-effect the-team"></div>
                             </div>
-                            <!-- carousel img item 4 end -->
-                            <!-- carousel img item 5 start -->
                             <div class="carousel-img-item hover-effect-img">
-                                <div class="hover-icons">
-                                    <a class="ion-ios-plus-empty" href="img/suravie/7.jpeg"></a>
-                                </div>
+                                <div class="hover-icons"><a class="ion-ios-plus-empty" href="img/suravie/7.jpeg"></a></div>
                                 <div class="inside-img-item-5 carousel-img-item-all"></div>
                                 <div class="hover-effect the-team"></div>
                             </div>
-                            <!-- carousel img item 5 end -->
                         </div>
-                        <!-- IMG carousel end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-m"></div>
-                <!-- divider end -->
-                <!-- owl nav start -->
                 <div class="owl-nav owl-nav-custom-inside"></div>
-                <!-- owl nav end -->            
             </div>
-            <!-- container end -->
-            <!-- divider start -->
             <div class="divider-xl"></div>
-            <!-- divider end -->
         </section>
-        <!-- inside end -->
-        <!-- blog start -->
+        <!-- reviews end -->
+
+        <!-- blog header start -->
         <section id="blog" class="section-all bg-dark">
-            <!-- divider start -->
             <div class="divider-xl"></div>
-            <!-- divider end -->
-            <!-- container start -->
             <div class="container">
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- section subtitle start -->
                         <h2 class="hero-subheading hero-subheading-dark">
-                            <span>06.</span>Stay up to date
+                            <span>04.</span>Dummy updates
                         </h2>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section title start -->
                         <h2 class="hero-heading hero-heading-dark">
-                            The <span>News</span>
+                            Sample <span>Blog</span>
                         </h2>
-                        <!-- section title end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- quote start -->
                         <div class="testimonial testimonial-bottom">
                             <div class="inner">
                                 <div class="quote">
                                     <blockquote class="quote-inner">
-                                        Stories from our kitchen — seasonal launches, chef notes, and celebrations at Sura Vie, Pacific Mall, NSP.
+                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                                     </blockquote>
                                 </div>
                             </div>
                         </div>
-                        <!-- quote end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
-            <!-- divider start -->
             <div class="divider-l"></div>
-            <!-- divider end -->
         </section>
-        <!-- blog end -->
-        <!-- blog start -->
+        <!-- blog header end -->
+
+        <!-- blog items start -->
         <section id="blog-2" class="section-all bg-light">
-            <!-- container start -->
             <div class="container-fluid nopadding">
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- blog item start -->
+                        <!-- Blog 1 -->
                         <div class="blog-item">
                             <div class="blog-content">
                                 <div class="blog-wrapper">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 1, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">January 10, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Simplicity is complex
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article One</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
-                                    <!-- section txt start -->
-                                    <p>
-                                        Crafted fresh to order with handpicked ingredients, authentic spices, and 20 years of Sura Vie hospitality.
-                                    </p>
-                                    <!-- section txt end -->
-                                    <!-- divider start -->
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- button start -->
                                     <div class="blog-tag blog-more" data-toggle="modal" data-target="#newsModal-1">Read more</div>
-                                    <!-- button end -->
                                 </div>
                             </div>
-                            <!-- section IMG start -->
-                            <img alt="Img" class="img-cover" src="img/suravie/5.jpeg">
-                            <!-- section IMG end -->
+                            <img alt="Blog 1" class="img-cover" src="img/suravie/5.jpeg">
                         </div>
-                        <!-- blog item end -->
-                        <!-- blog item start -->
+                        <!-- Blog 2 -->
                         <div class="blog-item">
                             <div class="blog-content">
                                 <div class="blog-wrapper">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 2, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">February 14, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Design is a process
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article Two</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
-                                    <!-- section txt start -->
-                                    <p>
-                                        Crafted fresh to order with handpicked ingredients, authentic spices, and 20 years of Sura Vie hospitality.
-                                    </p>
-                                    <!-- section txt end -->
-                                    <!-- divider start -->
+                                    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- button start -->
                                     <div class="blog-tag blog-more" data-toggle="modal" data-target="#newsModal-2">Read more</div>
-                                    <!-- button end -->
                                 </div>
                             </div>
-                            <!-- section IMG start -->
-                            <img alt="Img" class="img-cover" src="img/suravie/6.jpeg">
-                            <!-- section IMG end -->
+                            <img alt="Blog 2" class="img-cover" src="img/suravie/6.jpeg">
                         </div>
-                        <!-- blog item end -->
-                        <!-- blog item start -->
+                        <!-- Blog 3 -->
                         <div class="blog-item">
                             <div class="blog-content">
                                 <div class="blog-wrapper">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 3, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">March 22, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Aesthetic is a decision
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article Three</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
-                                    <!-- section txt start -->
-                                    <p>
-                                        Crafted fresh to order with handpicked ingredients, authentic spices, and 20 years of Sura Vie hospitality.
-                                    </p>
-                                    <!-- section txt end -->
-                                    <!-- divider start -->
+                                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- button start -->
                                     <div class="blog-tag blog-more" data-toggle="modal" data-target="#newsModal-3">Read more</div>
-                                    <!-- button end -->
                                 </div>
                             </div>
-                            <!-- section IMG start -->
-                            <img alt="Img" class="img-cover" src="img/suravie/4.jpeg">
-                            <!-- section IMG end -->
+                            <img alt="Blog 3" class="img-cover" src="img/suravie/4.jpeg">
                         </div>
-                        <!-- blog item end -->
-                        <!-- blog item start -->
+                        <!-- Blog 4 -->
                         <div class="blog-item">
                             <div class="blog-content">
                                 <div class="blog-wrapper">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 4, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">April 05, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Style is everything
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article Four</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
-                                    <!-- section txt start -->
-                                    <p>
-                                        Crafted fresh to order with handpicked ingredients, authentic spices, and 20 years of Sura Vie hospitality.
-                                    </p>
-                                    <!-- section txt end -->
-                                    <!-- divider start -->
+                                    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- button start -->
                                     <div class="blog-tag blog-more" data-toggle="modal" data-target="#newsModal-4">Read more</div>
-                                    <!-- button end -->
                                 </div>
                             </div>
-                            <!-- section IMG start -->
-                            <img alt="Img" class="img-cover" src="img/suravie/2.jpeg">
-                            <!-- section IMG end -->
+                            <img alt="Blog 4" class="img-cover" src="img/suravie/2.jpeg">
                         </div>
-                        <!-- blog item end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
-            <!-- divider start -->
             <div class="divider-m-2"></div>
-            <!-- divider end -->
         </section>
-        <!-- blog end -->
-        <!-- news modal 1 start -->
+        <!-- blog items end -->
+
+        <!-- news modal 1 -->
         <div aria-hidden="true" class="news-modal modal fade" id="newsModal-1" role="dialog" tabindex="-1">
-            <!-- news modal content start -->
             <div class="lower-page lower-page-modal">
                 <div class="modal-content">
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-xl"></div>
-                                <!-- divider end -->
                                 <div class="text">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 1, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">January 10, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Simplicity is complex
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article One</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
                                 </div>
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
+                                <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container-fluid nopadding nopadding-xs">
-                        <!-- divider start -->
                         <div class="divider-l"></div>
-                        <!-- divider end -->
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12 col-sm-12">
-                                <!-- carousel start -->
                                 <div class="carousel-item-img-wrapper carousel-item-img-wrapper-all">
                                     <div class="owl-carousel" id="owl-carousel-news-1">
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/1.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                C. Eastwood
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/3.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                W. Kar-wai
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/5.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                R. Redford
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/6.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                T. Scott
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
+                                        <div class="section-item"><img alt="Img" src="img/suravie/1.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author One</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/3.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Two</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/5.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Three</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/6.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Four</div></div>
                                     </div>
                                 </div>
-                                <!-- carousel end -->
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- owl nav start -->
                                 <div class="owl-nav owl-nav-custom-news-all owl-nav-custom-news-1"></div>
-                                <!-- owl nav end -->
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <div class="blog-quote">
-                                    <p>Authentic flavours, <span>crafted fresh</span> every day with <span>20 years</span> of hospitality.</p>
-                                </div>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <div class="blog-quote"><p>Sample quote text with <span>highlighted words</span> for <span>dummy layout</span> demo.</p></div>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- button start -->
                                 <div class="more-wraper-center" data-toggle="modal" data-dismiss="modal">
-                                    <div class="more-button-bg-center more-button-bg-center-dark more-button-bg-center-dark-close more-button-circle">
-                                    </div>
-                                    <div class="more-button-txt-center more-button-txt-center-close">
-                                        <button>
-                                        <span>Close</span>
-                                        </button>
-                                    </div>
+                                    <div class="more-button-bg-center more-button-circle"></div>
+                                    <div class="more-button-txt-center"><button><span>Close</span></button></div>
                                 </div>
-                                <!-- button end -->
                             </div>
                         </div>
-                        <!-- row end -->
-                        <!-- divider start -->
                         <div class="divider-xl"></div>
-                        <!-- divider end -->
                     </div>
-                    <!-- container end -->
                 </div>
             </div>
-            <!-- news modal content end -->
         </div>
-        <!-- news modal 1 end -->
-        <!-- news modal 2 start -->
+
+        <!-- news modal 2 -->
         <div aria-hidden="true" class="news-modal modal fade" id="newsModal-2" role="dialog" tabindex="-1">
-            <!-- news modal content start -->
             <div class="lower-page lower-page-modal">
                 <div class="modal-content">
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-xl"></div>
-                                <!-- divider end -->
                                 <div class="text">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 2, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">February 14, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Design is a process
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article Two</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
                                 </div>
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
+                                <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container-fluid nopadding nopadding-xs">
-                        <!-- divider start -->
                         <div class="divider-l"></div>
-                        <!-- divider end -->
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12 col-sm-12">
-                                <!-- carousel start -->
                                 <div class="carousel-item-img-wrapper carousel-item-img-wrapper-all">
                                     <div class="owl-carousel" id="owl-carousel-news-2">
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/1.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                C. Eastwood
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/3.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                W. Kar-wai
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/5.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                R. Redford
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/6.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                T. Scott
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
+                                        <div class="section-item"><img alt="Img" src="img/suravie/1.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author One</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/3.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Two</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/5.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Three</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/6.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Four</div></div>
                                     </div>
                                 </div>
-                                <!-- carousel end -->
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- owl nav start -->
                                 <div class="owl-nav owl-nav-custom-news-all owl-nav-custom-news-2"></div>
-                                <!-- owl nav end -->
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <div class="blog-quote">
-                                    <p>Authentic flavours, <span>crafted fresh</span> every day with <span>20 years</span> of hospitality.</p>
-                                </div>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <div class="blog-quote"><p>Sample quote text with <span>highlighted words</span> for <span>dummy layout</span> demo.</p></div>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- button start -->
                                 <div class="more-wraper-center" data-toggle="modal" data-dismiss="modal">
-                                    <div class="more-button-bg-center more-button-bg-center-dark more-button-bg-center-dark-close more-button-circle">
-                                    </div>
-                                    <div class="more-button-txt-center more-button-txt-center-close">
-                                        <button>
-                                        <span>Close</span>
-                                        </button>
-                                    </div>
+                                    <div class="more-button-bg-center more-button-circle"></div>
+                                    <div class="more-button-txt-center"><button><span>Close</span></button></div>
                                 </div>
-                                <!-- button end -->
                             </div>
                         </div>
-                        <!-- row end -->
-                        <!-- divider start -->
                         <div class="divider-xl"></div>
-                        <!-- divider end -->
                     </div>
-                    <!-- container end -->
                 </div>
             </div>
-            <!-- news modal content end -->
         </div>
-        <!-- news modal 2 end -->
-        <!-- news modal 3 start -->
+
+        <!-- news modal 3 -->
         <div aria-hidden="true" class="news-modal modal fade" id="newsModal-3" role="dialog" tabindex="-1">
-            <!-- news modal content start -->
             <div class="lower-page lower-page-modal">
                 <div class="modal-content">
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-xl"></div>
-                                <!-- divider end -->
                                 <div class="text">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 3, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">March 22, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Aesthetic is a decision
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article Three</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
                                 </div>
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
+                                <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container-fluid nopadding nopadding-xs">
-                        <!-- divider start -->
                         <div class="divider-l"></div>
-                        <!-- divider end -->
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12 col-sm-12">
-                                <!-- carousel start -->
                                 <div class="carousel-item-img-wrapper carousel-item-img-wrapper-all">
                                     <div class="owl-carousel" id="owl-carousel-news-3">
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/1.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                C. Eastwood
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/3.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                W. Kar-wai
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/5.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                R. Redford
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/6.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                T. Scott
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
+                                        <div class="section-item"><img alt="Img" src="img/suravie/1.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author One</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/3.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Two</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/5.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Three</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/6.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Four</div></div>
                                     </div>
                                 </div>
-                                <!-- carousel end -->
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- owl nav start -->
                                 <div class="owl-nav owl-nav-custom-news-all owl-nav-custom-news-3"></div>
-                                <!-- owl nav end -->
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <div class="blog-quote">
-                                    <p>Authentic flavours, <span>crafted fresh</span> every day with <span>20 years</span> of hospitality.</p>
-                                </div>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <div class="blog-quote"><p>Sample quote text with <span>highlighted words</span> for <span>dummy layout</span> demo.</p></div>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- button start -->
                                 <div class="more-wraper-center" data-toggle="modal" data-dismiss="modal">
-                                    <div class="more-button-bg-center more-button-bg-center-dark more-button-bg-center-dark-close more-button-circle">
-                                    </div>
-                                    <div class="more-button-txt-center more-button-txt-center-close">
-                                        <button>
-                                        <span>Close</span>
-                                        </button>
-                                    </div>
+                                    <div class="more-button-bg-center more-button-circle"></div>
+                                    <div class="more-button-txt-center"><button><span>Close</span></button></div>
                                 </div>
-                                <!-- button end -->
                             </div>
                         </div>
-                        <!-- row end -->
-                        <!-- divider start -->
                         <div class="divider-xl"></div>
-                        <!-- divider end -->
                     </div>
-                    <!-- container end -->
                 </div>
             </div>
-            <!-- news modal content end -->
         </div>
-        <!-- news modal 3 end -->
-        <!-- news modal 4 start -->
+
+        <!-- news modal 4 -->
         <div aria-hidden="true" class="news-modal modal fade" id="newsModal-4" role="dialog" tabindex="-1">
-            <!-- news modal content start -->
             <div class="lower-page lower-page-modal">
                 <div class="modal-content">
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-xl"></div>
-                                <!-- divider end -->
                                 <div class="text">
-                                    <!-- section subtitle start -->
-                                    <span class="blog-tag">November 4, 2021</span>
-                                    <!-- section subtitle end -->
-                                    <!-- divider start -->
+                                    <span class="blog-tag">April 05, 2026</span>
                                     <div class="divider-m"></div>
-                                    <!-- divider end -->
-                                    <!-- section title start -->
-                                    <h2>
-                                        Style is everything
-                                    </h2>
-                                    <!-- section title end -->
-                                    <!-- divider start -->
+                                    <h2>Dummy Article Four</h2>
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
                                 </div>
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
+                                <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container-fluid nopadding nopadding-xs">
-                        <!-- divider start -->
                         <div class="divider-l"></div>
-                        <!-- divider end -->
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12 col-sm-12">
-                                <!-- carousel start -->
                                 <div class="carousel-item-img-wrapper carousel-item-img-wrapper-all">
                                     <div class="owl-carousel" id="owl-carousel-news-4">
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/1.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                C. Eastwood
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/3.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                W. Kar-wai
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/5.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                R. Redford
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
-                                        <!-- section item start -->
-                                        <div class="section-item">
-                                            <img alt="Img" src="img/suravie/6.jpeg">
-                                            <!-- divider start -->
-                                            <div class="divider-m"></div>
-                                            <!-- divider end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner">
-                                                Photo Credit:                                                
-                                            </div>
-                                            <!-- section title end -->
-                                            <!-- section title start -->
-                                            <div class="section-title-inner section-title-inner-dark">
-                                                T. Scott
-                                            </div>
-                                            <!-- section title end -->
-                                        </div>
-                                        <!-- section item end -->
+                                        <div class="section-item"><img alt="Img" src="img/suravie/1.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author One</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/3.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Two</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/5.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Three</div></div>
+                                        <div class="section-item"><img alt="Img" src="img/suravie/6.jpeg"><div class="divider-m"></div><div class="section-title-inner">Photo Credit:</div><div class="section-title-inner section-title-inner-dark">Author Four</div></div>
                                     </div>
                                 </div>
-                                <!-- carousel end -->
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- owl nav start -->
                                 <div class="owl-nav owl-nav-custom-news-all owl-nav-custom-news-4"></div>
-                                <!-- owl nav end -->
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- container end -->
-                    <!-- container start -->
                     <div class="container">
-                        <!-- row start -->
                         <div class="row">
                             <div class="col-md-12">
-                                <!-- divider start -->
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <div class="blog-quote">
-                                    <p>Authentic flavours, <span>crafted fresh</span> every day with <span>20 years</span> of hospitality.</p>
-                                </div>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <div class="blog-quote"><p>Sample quote text with <span>highlighted words</span> for <span>dummy layout</span> demo.</p></div>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- section txt start -->
-                                <p class="text">
-                                    Welcome to Sura Vie – Where Flavor Meets Elegance! At Sura Vie, we blend tradition with innovation to serve you an unforgettable culinary experience at Pacific Mall, NSP, Pitampura.                                
-                                </p>
-                                <!-- section txt end -->
-                                <!-- divider start -->
+                                <p class="text">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
-                                <!-- button start -->
                                 <div class="more-wraper-center" data-toggle="modal" data-dismiss="modal">
-                                    <div class="more-button-bg-center more-button-bg-center-dark more-button-bg-center-dark-close more-button-circle">
-                                    </div>
-                                    <div class="more-button-txt-center more-button-txt-center-close">
-                                        <button>
-                                        <span>Close</span>
-                                        </button>
-                                    </div>
+                                    <div class="more-button-bg-center more-button-circle"></div>
+                                    <div class="more-button-txt-center"><button><span>Close</span></button></div>
                                 </div>
-                                <!-- button end -->
                             </div>
                         </div>
-                        <!-- row end -->
-                        <!-- divider start -->
                         <div class="divider-xl"></div>
-                        <!-- divider end -->
                     </div>
-                    <!-- container end -->
                 </div>
             </div>
-            <!-- news modal content end -->
         </div>
-        <!-- news modal 4 end -->
+
         <!-- contact start -->
         <section id="contact" class="section-all">
-            <!-- container start -->
             <div class="container-fluid">
-                <!-- row start -->
                 <div class="row">
-                    <!-- parallax wrapper start -->
                     <div class="parallax parallax-all parallax-contact" data-parallax-speed="0.75">
-                        <!-- parallax borders start -->
-                        <div class="borders"></div>
-                        <!-- parallax borders end -->
-                        <!-- parallax overlay start -->
                         <div class="parallax-overlay"></div>
-                        <!-- parallax overlay end -->
-                        <!-- parallax content start -->
                         <div class="parallax-content">
-                            <!-- section subtitle start -->
                             <h2 class="hero-subheading">
-                                <span>07.</span>Let's talk
+                                <span>05.</span>Get in touch
                             </h2>
-                            <!-- section subtitle end -->
-                            <!-- divider start -->
                             <div class="divider-m"></div>
-                            <!-- divider end -->
-                            <!-- section title start -->
                             <h2 class="hero-heading">
-                                The <span>Contact</span>
+                                Contact <span>Us</span>
                             </h2>
-                            <!-- section title end -->
-                            <!-- divider start -->
                             <div class="divider-l"></div>
-                            <!-- divider end -->
-                            <!-- contact info start -->
                             <div class="contact-info-wrapper">
-                                <!-- col start -->
                                 <div class="col-md-4 col-sm-12">
                                     <div class="contact-info-description">
                                         <i class="ion-ios-location-outline contact-info-description-img"></i>
-                                        <!-- divider start -->
                                         <div class="divider-m"></div>
-                                        <!-- divider end -->
-                                        <span class="contact-info-text">NSP, Second Floor, Pacific Mall, Pitampura, New Delhi, 110034</span>
+                                        <span class="contact-info-text">123 Sample Street, Demo Tower, Placeholder City, 000000</span>
                                     </div>
-                                    <!-- divider start -->
                                     <div class="divider-m visible-mobile-devices"></div>
-                                    <!-- divider end -->
                                 </div>
-                                <!-- col end -->
-                                <!-- col start -->
                                 <div class="col-md-4 col-sm-12">
                                     <div class="contact-info-description">
                                         <i class="ion-ios-telephone-outline contact-info-description-img large"></i>
-                                        <!-- divider start -->
                                         <div class="divider-m"></div>
-                                        <!-- divider end -->
-                                        <span class="contact-info-text large">+91(12345) 67 899</span>
+                                        <span class="contact-info-text large">+00 (000) 000-0000</span>
                                     </div>
-                                    <!-- divider start -->
                                     <div class="divider-m visible-mobile-devices"></div>
-                                    <!-- divider end -->
                                 </div>
-                                <!-- col end -->
-                                <!-- col start -->
                                 <div class="col-md-4 col-sm-12">
                                     <div class="contact-info-description">
                                         <i class="ion-ios-email-outline contact-info-description-img"></i>
-                                        <!-- divider start -->
                                         <div class="divider-m"></div>
-                                        <!-- divider end -->
-                                        <span class="contact-info-text"><a class="link-effect link-effect-light" href="mailto:digital@skrestaurants.com">digital@skrestaurants.com</a></span>
+                                        <span class="contact-info-text"><a class="link-effect link-effect-light" href="mailto:info@example.com">info@example.com</a></span>
                                     </div>
                                 </div>
-                                <!-- col end -->
-                                <!-- col start -->
                                 <div class="col-md-12 col-sm-12">
-                                    <!-- divider start -->
                                     <div class="divider-l"></div>
-                                    <!-- divider end -->
                                     <div class="contact-info-description">
-                                        <!-- button start -->
                                         <div class="more-wraper-center contact-modal-launcher">
                                             <div class="more-button-bg-center more-button-circle"></div>
                                             <div class="more-button-txt-center">
-                                                <span>Use the Form</span>
+                                                <span>Send Message</span>
                                             </div>
                                         </div>
-                                        <!-- button end -->
                                     </div>
                                 </div>
-                                <!-- col end -->
                             </div>
-                            <!-- contact info end -->
                         </div>
-                        <!-- parallax content end -->
-                        <!-- waves start -->
                         <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
                             viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
                             <defs>
                                 <path id="gentle-wave-5" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
                             </defs>
                             <g class="parallax">
-                                <use xlink:href="#gentle-wave-5" x="48" y="0" fill="rgba(255, 255, 255, 0.7" />
-                                <use xlink:href="#gentle-wave-5" x="48" y="3" fill="rgba(233, 227, 74, 0.55)" />
-                                <use xlink:href="#gentle-wave-5" x="48" y="5" fill="rgba(255, 255, 255, 0.3)" />
-                                <use xlink:href="#gentle-wave-5" x="48" y="7" fill="#fff" />
+                                <use xlink:href="#gentle-wave-5" x="48" y="0" fill="rgba(255, 107, 74, 0.45)" />
+                                <use xlink:href="#gentle-wave-5" x="48" y="3" fill="rgba(20, 184, 166, 0.45)" />
+                                <use xlink:href="#gentle-wave-5" x="48" y="5" fill="rgba(244, 247, 246, 0.5)" />
+                                <use xlink:href="#gentle-wave-5" x="48" y="7" fill="#f4f7f6" />
                             </g>
                         </svg>
-                        <!-- waves end -->
                     </div>
-                    <!-- parallax wrapper end -->
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
         </section>
         <!-- contact end -->
+
         <!-- contact modal start -->
         <div class="contact-modal">
-            <!-- container start -->
             <div class="container">
-                <!-- center container start -->
                 <div class="center-container-contact-modal">
-                    <!-- center block start -->
                     <div class="center-block-contact-modal">
-                        <!-- row start -->
                         <div class="row center-block-contact-modal-padding-top">
                             <div class="col-lg-12">
-                                <!-- section subtitle start -->
                                 <h2 class="hero-subheading hero-subheading-dark">
-                                    <span>07.</span>Let's talk
+                                    <span>05.</span>Demo inquiry form
                                 </h2>
-                                <!-- section subtitle end -->
-                                <!-- divider start -->
                                 <div class="divider-m"></div>
-                                <!-- divider end -->
-                                <!-- section title start -->
                                 <h2 class="hero-heading hero-heading-dark">
-                                    Please <span>Write</span>
+                                    Drop a <span>Note</span>
                                 </h2>
-                                <!-- section title end -->
-                                <!-- divider start -->
                                 <div class="divider-l"></div>
-                                <!-- divider end -->
                             </div>
                         </div>
-                        <!-- row end -->
-                        <!-- row start -->
                         <div class="row contact-modal-wrapper">
-                            <!-- col start -->
                             <div>
-                                <!-- contact form start -->
                                 <div id="contact-form">
-                                    <form action="contact.php" id="form" method="post" name="send">
-                                        <!-- col start -->
+                                    <form action="#" id="form" method="post" name="send">
                                         <div class="col-sm-6 col-md-6 col-lg-6">
-                                            <input class="requiredField name" id="name" name="name" placeholder="Name" type="text">
+                                            <input class="requiredField name" id="name" name="name" placeholder="Your Name (Dummy)" type="text">
                                         </div>
-                                        <!-- col end -->
-                                        <!-- col start -->
                                         <div class="col-sm-6 col-md-6 col-lg-6">
-                                            <input class="requiredField email" id="email" name="email" placeholder="Email" type="text">
+                                            <input class="requiredField email" id="email" name="email" placeholder="you@example.com" type="text">
                                         </div>
-                                        <!-- col end -->
-                                        <!-- col start -->
                                         <div class="make-space">
                                             <input class="requiredField subject" id="subject" name="subject" placeholder="Subject" type="text">
                                         </div>
-                                        <!-- col end -->
-                                        <!-- col start -->
                                         <div class="make-space">
-                                            <textarea class="requiredField message" id="message" name="message" placeholder="Message"></textarea>
+                                            <textarea class="requiredField message" id="message" name="message" placeholder="Write your dummy message here..."></textarea>
                                         </div>
-                                        <!-- col end -->
                                         <div>
-                                            <!-- button start -->
                                             <div class="more-wraper-center more-wraper-center-form">
-                                                <div class="more-button-bg-center more-button-bg-center-dark more-button-bg-center-dark-close more-button-circle"></div>
-                                                <div class="more-button-txt-center more-button-txt-center-close">
-                                                    <button>
-                                                    <span>Submit</span>
-                                                    </button>
+                                                <div class="more-button-bg-center more-button-circle"></div>
+                                                <div class="more-button-txt-center">
+                                                    <button type="submit"><span>Submit</span></button>
                                                 </div>
                                             </div>
-                                            <!-- button end -->
                                         </div>
                                     </form>
                                 </div>
-                                <!-- contact form end -->
                             </div>
-                            <!-- col end -->
                         </div>
-                        <!-- row end -->
-                        <!-- divider start -->
                         <div class="divider-l"></div>
-                        <!-- divider end -->
-                        <!-- row start -->
                         <div class="row center-block-contact-modal-padding-bottom">
                             <div class="col-lg-12">
-                                <!-- contact modal closer start -->
                                 <div class="contact-modal-closer">
                                     <span class="ion-close"></span>
                                 </div>
-                                <!-- contact modal closer end -->
                             </div>
                         </div>
-                        <!-- row end -->
                     </div>
-                    <!-- center block end -->
                 </div>
-                <!-- center container end -->
             </div>
-            <!-- container end -->
         </div>
         <!-- contact modal end -->
+
         <!-- footer start -->
         <section id="footer" class="section-all bg-light">
-            <!-- divider start -->
             <div class="divider-xl"></div>
-            <!-- divider end -->
-            <!-- container start -->
             <div class="container-fluid">
-                <!-- row start -->
                 <div class="row">
-                    <!-- col start -->
                     <div class="col-lg-12">
-                        <!-- section subtitle start -->
                         <h2 class="hero-subheading hero-subheading-dark">
-                            <span>08.</span>Where to find us
+                            <span>06.</span>Sample map location
                         </h2>
-                        <!-- section subtitle end -->
-                        <!-- divider start -->
                         <div class="divider-m"></div>
-                        <!-- divider end -->
-                        <!-- section title start -->
                         <h2 class="hero-heading hero-heading-dark">
-                            The <span>Location</span>
+                            Find <span>Us</span>
                         </h2>
-                        <!-- section title end -->
                     </div>
-                    <!-- col end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row">
-                    <!-- google maps wrapper start -->
                     <div id="google-maps-wrapper">
-                        <!-- google maps start -->
                         <div class="google-maps">
-                            <iframe src=
-                                "https://maps.google.com/maps/ms?msa=0&amp;msid=211966962386664154949.0004e6fcf6a48ede4754f&amp;hl=en&amp;ie=UTF8&amp;t=m&amp;iwloc=0004e6fcfe81051738dcb&amp;ll=48.857981,2.293514&amp;spn=0,0&amp;z=10&amp;output=embed">
-                            </iframe>
+                            <iframe src="https://maps.google.com/maps?q=New%20York&amp;t=&amp;z=12&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
                         </div>
-                        <!-- google maps end -->
                     </div>
-                    <!-- google maps wrapper end -->
                 </div>
-                <!-- row end -->
-                <!-- divider start -->
                 <div class="divider-l"></div>
-                <!-- divider end -->
-                <!-- row start -->
                 <div class="row sv-foot">
                     <div class="container">
                         <div class="row">
                             <div class="col-md-4 col-sm-12" style="margin-bottom:30px">
-                                <div class="footer-credits-logo" style="margin:0 0 18px;text-align:left">
-                                    <a href="#home"><img alt="Sura Vie Logo" src="img/suravie/logo.png" style="padding:0;background:transparent;height:46px"></a>
+                                <div style="margin:0 0 18px;text-align:left">
+                                    <a href="#home" style="text-decoration:none"><span class="brand-logo-text" style="font-size:28px">Demo <span>Bistro</span></span></a>
                                 </div>
-                                <p style="font-size:13px;line-height:1.7;color:#b5aa99;max-width:340px">Welcome to Suravie – Where Flavor Meets Elegance! At Suravie, we blend tradition with innovation to serve you an unforgettable culinary experience. From handpicked ingredients to handcrafted recipes, flavor, and finesse. Step into a world of warm hospitality, inviting ambiance, and food that speaks to the soul.</p>
+                                <p style="font-size:13px;line-height:1.7;color:#9eb4be;max-width:340px">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+                                </p>
                                 <div class="sv-socials">
                                     <a href="#home" aria-label="Facebook"><i class="ion-social-facebook"></i></a>
                                     <a href="#home" aria-label="Twitter"><i class="ion-social-twitter"></i></a>
                                     <a href="#home" aria-label="Instagram"><i class="ion-social-instagram"></i></a>
                                     <a href="#home" aria-label="LinkedIn"><i class="ion-social-linkedin"></i></a>
-                                    <a href="#home" aria-label="Threads">@</a>
                                     <a href="#home" aria-label="YouTube"><i class="ion-social-youtube"></i></a>
                                 </div>
                             </div>
                             <div class="col-md-2 col-sm-4" style="margin-bottom:24px">
-                                <h4>About</h4>
+                                <h4>Links</h4>
                                 <ul>
                                     <li><a href="#about">About Us</a></li>
-                                    <li><a href="#contact">Join Us</a></li>
-                                    <li><a href="#works">Our Menu</a></li>
-                                    <li><a href="#contact">Franchise</a></li>
+                                    <li><a href="#works">Sample Menu</a></li>
+                                    <li><a href="#inside">Reviews</a></li>
+                                    <li><a href="#blog">Blog</a></li>
                                 </ul>
                             </div>
                             <div class="col-md-3 col-sm-4" style="margin-bottom:24px">
-                                <h4>Facilities</h4>
+                                <h4>Services</h4>
                                 <ul>
-                                    <li><a href="#contact">Private Functions</a></li>
-                                    <li><a href="#menu">Menu Gallery</a></li>
+                                    <li><a href="#contact">Dummy Events</a></li>
+                                    <li><a href="#menu">Photo Gallery</a></li>
                                     <li><a href="#works">Special Offers</a></li>
-                                    <li><a href="#works">Special Menu</a></li>
                                     <li><a href="#works">Weekend Menu</a></li>
+                                    <li><a href="#contact">Reservations</a></li>
                                 </ul>
                             </div>
                             <div class="col-md-3 col-sm-4" style="margin-bottom:24px">
                                 <h4>Contact</h4>
                                 <ul>
-                                    <li><i class="ion-ios-location-outline" style="color:#e9e34a;margin-right:8px"></i>NSP, Second Floor, Pacific Mall, Pitampura, New Delhi, Delhi, 110034</li>
-                                    <li><i class="ion-ios-email-outline" style="color:#e9e34a;margin-right:8px"></i><a href="mailto:digital@skrestaurants.com">digital@skrestaurants.com</a></li>
-                                    <li><i class="ion-ios-telephone-outline" style="color:#e9e34a;margin-right:8px"></i><a href="tel:+911234567899">+91(12345) 67 899</a></li>
-                                    <li><i class="ion-ios-clock-outline" style="color:#e9e34a;margin-right:8px"></i>11 am - 02 am</li>
+                                    <li><i class="ion-ios-location-outline" style="color:#ff6b4a;margin-right:8px"></i>123 Sample Street, Demo Tower, Placeholder City, 000000</li>
+                                    <li><i class="ion-ios-email-outline" style="color:#ff6b4a;margin-right:8px"></i><a href="mailto:info@example.com">info@example.com</a></li>
+                                    <li><i class="ion-ios-telephone-outline" style="color:#ff6b4a;margin-right:8px"></i><a href="tel:+000000000000">+00 (000) 000-0000</a></li>
+                                    <li><i class="ion-ios-clock-outline" style="color:#ff6b4a;margin-right:8px"></i>09:00 AM - 11:00 PM</li>
                                 </ul>
                             </div>
                         </div>
                         <div class="sv-foot-btm">
-                            &copy; 2025 <span>Suravie</span>, All Rights Reserved
+                            <div>&copy; 2026 <span>Demo Bistro</span>. All Rights Reserved.</div>
+                            <div class="kads-credit">Developed and created by <strong>Kads Digital Solutions</strong></div>
                         </div>
                     </div>
                 </div>
-                <!-- row end -->
             </div>
-            <!-- container end -->
-            <!-- divider start -->
-            <div class="divider-l"></div>
-            <!-- divider end -->
         </section>
         <!-- footer end -->
+
         <!-- to top arrow start -->
         <a href="#home">
             <div class="to-top-arrow">
@@ -2365,6 +1640,7 @@
             </div>
         </a>
         <!-- to top arrow end -->
+
         <!-- photoSwipe background start -->
         <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
             <div class="pswp__bg"></div>
@@ -2377,9 +1653,10 @@
                 <div class="pswp__ui pswp__ui--hidden">
                     <div class="pswp__top-bar">
                         <div class="pswp__counter"></div>
-                        <button class="pswp__button pswp__button--close" title="Close (Esc)"></button> <button class="pswp__button pswp__button--share" title=
-                            "Share"></button> <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom" title=
-                            "Zoom in/out"></button>
+                        <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                        <button class="pswp__button pswp__button--share" title="Share"></button>
+                        <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                        <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
                         <div class="pswp__preloader">
                             <div class="pswp__preloader__icn">
                                 <div class="pswp__preloader__cut">
@@ -2391,8 +1668,8 @@
                     <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
                         <div class="pswp__share-tooltip"></div>
                     </div>
-                    <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button> <button class="pswp__button pswp__button--arrow--right" title=
-                        "Next (arrow right)"></button>
+                    <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+                    <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
                     <div class="pswp__caption">
                         <div class="pswp__caption__center"></div>
                     </div>
@@ -2400,8 +1677,9 @@
             </div>
         </div>
         <!-- photoSwipe background end -->
+
         <!-- scripts start -->
-        <script src="js/plugins.js"></script> 
+        <script src="js/plugins.js"></script>
         <script src="js/foodex-01.js"></script>
         <!-- scripts end -->
     </body>
